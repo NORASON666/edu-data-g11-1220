@@ -19,6 +19,7 @@ p{font-size:36px;line-height:1.6;margin-top:30px;max-width:720px}p.d{color:var(-
 s{text-decoration-color:var(--c1);text-decoration-thickness:10px;color:var(--dim)}
 .lab{position:absolute;left:0;top:0;font-size:30px;white-space:nowrap;opacity:0;transition:opacity .5s;text-align:center;line-height:1.3}
 .lab b{font-size:46px;font-weight:900;display:block}
+.rs{display:flex;gap:44px;margin-top:30px;font-size:28px}.rs b{display:block;font-size:54px;font-weight:900;line-height:1.2}.rs i{font-style:normal;font-size:24px;color:var(--dim)}.k1{color:var(--c1)}.k2{color:var(--c2)}.k3{color:var(--c3)}.k4{color:var(--c4)}.no b{opacity:.7}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:90px;margin-top:60px}
 .two h3{font-size:56px;font-weight:900;line-height:1.3}.two p{font-size:32px;margin-top:22px;max-width:none}
 table{border-collapse:collapse;margin-top:56px;width:1680px;font-size:34px}td,th{text-align:left;padding:30px 30px 30px 0;border-top:2px solid #3b584a;vertical-align:top;line-height:1.45}th{color:var(--dim);font-weight:500;font-size:28px;border:0;padding-bottom:14px}td b{font-weight:900;font-size:44px}
@@ -26,14 +27,14 @@ table{border-collapse:collapse;margin-top:56px;width:1680px;font-size:34px}td,th
 </style></head><body>
 <div id="stage"><div id="gl"></div><div id="labs"></div>
 <section class="s mid"><div class="col"><h1>數位學習，<br>有用嗎？</h1><p>我們拿 8 週的使用紀錄和第二次段考，<br>看看資料能回答到哪裡。</p><p class="d">第 11 組　情境 C-1：同年級不同班級</p></div></section>
-<section class="s mid"><div class="col"><h2>先把問題<br>問對</h2><p style="font-size:46px"><s>數位學習是否提升成效？</s></p><p style="font-size:46px;font-weight:900">五年級四個班的第二次數學段考<span class="y n">是否不同</span>？</p><p class="d">「提升」是因果說法，現有資料只能比較班級差異。</p></div></section>
+<section class="s mid"><div class="col"><h2>先把問題<br>問對</h2><p style="font-size:46px"><s>數位學習是否提升成效？</s></p><p style="font-size:46px;font-weight:900">各班學生的因材網使用時間或任務完成率，和第二次數學段考<span class="y n">有沒有關聯</span>？</p><p class="d">「提升」是因果說法，現有資料只能看兩件事是否一起變化。</p></div></section>
 <section class="s mid"><div class="col"><h2>每一顆球，<br>都是一位學生</h2><p>全校 392 人、16 個班。<br>亮起來的是五年級，<b>98 人、4 個班</b>。</p><p class="d">10 個檔案整合：8 週使用紀錄、段考成績、班級標籤。全部是模擬資料。</p></div></section>
 <section class="s mid"><div class="col"><h2>使用時間，<br><span class="r">C01 最少</span></h2><p>C01 每週平均 45 分鐘，明顯少於 C02 的 77 分鐘和 C03 的 80 分鐘<span class="n">（p＜.001）</span>。</p><p class="d">縱軸是每週平均使用分鐘，橫線是各班平均，98 人。</p></div></section>
-<section class="s mid"><div class="col"><h2>第二次段考，<br>C03 高於 <span class="r">C01</span></h2><div class="big r" style="margin-top:36px">9.88 分</div><p>四班平均有顯著差異<span class="n">（p＝.033）</span>，但兩兩比較只有 C03 和 C01 能確定不同。</p><p class="d">Welch F(3, 50.88)＝3.14，ω²＝.05，96 人。</p></div></section>
-<section class="s mid"><div class="col"><h2>用得越多，<br>分數也越高？</h2><div class="big y" style="margin-top:36px">r＝.70</div><p>每週使用時間和第二次段考是強正相關，四個班的趨勢線都往上。</p><p class="d">p＜.001，96 人。平臺提醒顯著性可能高估。</p></div></section>
+<section class="s mid"><div class="col"><h2>用得越多，<br>分數也越高？</h2><div class="big y" style="margin-top:36px">r＝.70</div><p><b>四個班都有顯著關聯。</b></p><div class="rs"><div class="k1">C01<b>.55</b><i>顯著</i></div><div class="k2">C02<b>.67</b><i>顯著</i></div><div class="k3">C03<b>.77</b><i>顯著</i></div><div class="k4">C04<b>.73</b><i>顯著</i></div></div><p class="d">每週使用時間和第二次數學段考，96 人。</p></div></section>
+<section class="s mid"><div class="col"><h2>任務做完，<br>分數就高？</h2><div class="big b" style="margin-top:36px">r＝.31</div><p><b>不一定，只有 C04 明確。</b></p><div class="rs"><div class="k1 no">C01<b>.44</b><i>邊緣</i></div><div class="k2 no">C02<b>.13</b><i>不顯著</i></div><div class="k3 no">C03<b>.41</b><i>邊緣</i></div><div class="k4">C04<b>.64</b><i>顯著</i></div></div><p class="d">任務完成率和第二次數學段考，96 人。邊緣：校正後不顯著。</p></div></section>
 <section class="s mid"><div class="col"><h2>一起出現，<br>不等於造成</h2><p>主動或原本程度好的學生，可能本來就用得多、也考得好。</p><p>我們只看第二次段考，也沒有教學方式和作業安排的資料，所以<b class="r">不能說多用就會進步</b>。</p></div></section>
-<section class="s"><h2>所以，我們先找原因</h2><div class="two"><div><h3 class="y">五年級數學跨班共備</h3><p>四班各帶一份平臺任務和一題常錯題，一起討論。不做班級排名。</p><p>教學組長召集，下學期第 3、7、11、15 週，每次 40 分鐘。</p></div><div><h3 class="r">C01 小規模學習支持</h3><p>先診斷弱點概念，再問為什麼用得少：設備、帳號、時間，還是任務安排？</p><p>導師、數學教師與輔導室，第 4 週診斷，第 5 到 11 週每週 20 分鐘。</p></div></div></section>
-<section class="s"><h2>怎麼知道有沒有效</h2><table><tr><th>看什麼</th><th>現在</th><th>目標</th><th>沒達到就</th></tr><tr><td>班級最大差距</td><td><b>9.88 分</b></td><td>縮小，且各班平均不下降</td><td>下學期兩次段考都沒縮小，停下來重新找原因</td></tr><tr><td>C01 任務完成率</td><td><b>86.56%</b></td><td>90% 以上</td><td>第 7 週沒提高，減少或更換任務</td></tr><tr><td>弱點概念答對率</td><td>第 4 週短測</td><td>提高 10 個百分點</td><td>第 11 週沒進步，改用其他支持方式</td></tr></table></section>
+<section class="s"><h2>所以，我們先找原因</h2><div class="two"><div><h3 class="y">五年級數學跨班共備</h3><p>完成率和成績的關聯各班不同，先看各班怎麼安排任務。不做班級排名。</p><p>教學組長召集，下學期第 3、7、11、15 週，每次 40 分鐘。</p></div><div><h3 class="r">C01 小規模學習支持</h3><p>C01 的使用時間和完成率都最低。先診斷弱點概念，再問原因：設備、帳號、時間，還是任務安排？</p><p>導師、數學教師與輔導室，第 4 週診斷，第 5 到 11 週每週 20 分鐘。</p></div></div></section>
+<section class="s"><h2>怎麼知道有沒有效</h2><table><tr><th>看什麼</th><th>現在</th><th>目標</th><th>沒達到就</th></tr><tr><td>四班成績差距</td><td><b>9.88 分</b></td><td>縮小，且各班平均不下降</td><td>下學期兩次段考都沒縮小，停下來重新找原因</td></tr><tr><td>C01 任務完成率</td><td><b>86.56%</b></td><td>90% 以上</td><td>第 7 週沒提高，減少或更換任務</td></tr><tr><td>弱點概念答對率</td><td>第 4 週短測</td><td>提高 10 個百分點</td><td>第 11 週沒進步，改用其他支持方式</td></tr></table></section>
 <section class="s mid"><div class="col"><h2>AI 起草，<br>人來決定</h2><p>數字由平臺計算，再用原始檔重算核對。</p><p>AI 幫忙寫初稿，我們刪掉「向最好的班學習」和「增加使用分鐘」這類說法。</p><p class="d">第 11 組　謝謝大家</p></div></section>
 <div id="src">資料：計畫提供的國小範例資料（模擬）</div><div id="pg"></div></div>
 <script src="three.min.js"></script><script src="data.js"></script>
@@ -55,7 +56,7 @@ function glyph(ch,size){const c=document.createElement('canvas');c.width=c.heigh
  return o.map((q,i)=>[(q[0]-mx)/h*size,-(q[1]-my)/h*size,((i*37)%11-5)*.09])}
 const hide=i=>[Math.sin(i*2.4)*15,Math.cos(i*1.7)*9,-14-(i%7)];
 const ring=(i,n,r,y=0)=>{const a=i/n*6.2832;return[Math.cos(a)*r,y,Math.sin(a)*r]};
-const use=swarm(f=>f[2],YM),exam=swarm(f=>f[1],Y),q=glyph('？',11),ne=glyph('≠',10.5);
+const use=swarm(f=>f[2],YM),q=glyph('？',11),ne=glyph('≠',10.5);
 const st=(pos,col,size)=>({pos,col,size});
 const isF=i=>i<F.length,cl=i=>COL[F[i][0]];
 const seen=[0,0,0,0],slot=F.map(f=>seen[f[0]]++),cnt={};
@@ -65,14 +66,15 @@ const gridAt=i=>{if(isF(i)){const p=grid(5,F[i][0],slot[i]);p[1]=1.6;return p}co
 const off=i=>isF(i)?null:st(hide(i),DIM,0);
 const floor=i=>{const a=i*2.39996,r=.62*Math.sqrt(i);return st([Math.cos(a)*r*1.5,-8.2,Math.sin(a)*r-3],isF(i)?cl(i):DIM,isF(i)?.8:.5)};
 const scat=i=>{const f=F[i];return f[1]==null?st(hide(i),DIM,0):st([f[2]/15-6,Y(f[1]),(1.5-f[0])*.5],cl(i),1)};
+const scat2=i=>{const f=F[i];return f[1]==null?st(hide(i),DIM,0):st([f[3]*.12-6,Y(f[1]),(1.5-f[0])*.5],cl(i),1)};
 // 每一頁：球的位置、鏡頭、畫面右移量、標籤
 const V=[
  {f:i=>st(q[i],isF(i)?cl(i):INK,isF(i)?1.25:.85),cam:[3,0,19],sh:430,sway:.35},
  {f:i=>{if(!isF(i))return st(hide(i),DIM,0);const k=slot[i],a=k*2.39996,r=.3*Math.sqrt(k+.3);return st([CX(F[i][0])+Math.cos(a)*r,Math.sin(a)*r,((k*13)%7-3)*.12],cl(i),1.5)},cam:[-3,1.5,17],sh:470,sway:.25},
  {f:i=>st(gridAt(i),isF(i)?cl(i):DIM,isF(i)?1.25:.9),cam:[9,12,15],sh:420,sway:.12,labs:[0,1,2,3].map(c=>({p:[CX(c),3.9,1.65],h:'C0'+(c+1),c}))},
  {f:i=>off(i)||st(use[i],cl(i),1.1),cam:[0,0,19.5],ly:-.6,sh:430,sway:.05,axis:1,mins:1,means:[45.29,76.70,80.05,62.07]},
- {f:i=>off(i)||(exam[i]?st(exam[i],cl(i),1.1):st(hide(i),DIM,0)),cam:[0,0,19.5],ly:-.6,sh:430,sway:.05,axis:1,means:[69.24,73.83,79.12,73.48]},
  {f:i=>off(i)||scat(i),cam:[0,.2,19.5],ly:-.6,sh:430,sway:.12,axis:1,lines:1,labs:[0,50,100,150].map(m=>({p:[m/15-6,-5.1,0],h:m,dim:1})).concat({p:[0,-6,0],h:'每週使用時間（分鐘）'})},
+ {f:i=>off(i)||scat2(i),cam:[0,.2,19.5],ly:-.6,sh:430,sway:.12,axis:1,lines:2,labs:[0,25,50,75,100].map(m=>({p:[m*.12-6,-5.1,0],h:m,dim:1})).concat({p:[0,-6,0],h:'任務完成率（%）'})},
  {f:i=>st(ne[i],isF(i)?cl(i):INK,isF(i)?1.25:.85),cam:[-3,0,19],sh:430,sway:.35},
  {f:floor,cam:[0,3,17],sh:0,sway:.1},{f:floor,cam:[2,3,17],sh:0,sway:.1},
  {f:i=>{const j=isF(i)?i*4:Math.floor((i-F.length)*4/3)+1,a=j*2.39996,y=1-2*(j+.5)/N,r=Math.sqrt(1-y*y)*4.6;return st([Math.cos(a)*r,y*4.6,Math.sin(a)*r],isF(i)?cl(i):DIM,isF(i)?1.4:.8)},cam:[0,2,17],sh:430,sway:0,spin:1}];
@@ -86,7 +88,7 @@ if(R){R.setSize(1920,1080,false);$('#gl').append(R.domElement);scene=new THREE.S
  const mat=(c,o=0)=>new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:o});
  axis=new THREE.Group();for(let v=50;v<=100;v+=10){const m=new THREE.Mesh(new THREE.BoxGeometry(13,.018,.018),mat('#6f9482'));m.position.set(0,Y(v),-.6);axis.add(m)}scene.add(axis);
  for(let c=0;c<4;c++){const m=new THREE.Mesh(new THREE.BoxGeometry(2.6,.09,.09),mat(COL[c]));m.position.set(CX(c),0,.35);scene.add(m);meanBars.push(m);
-  const L=DATA.lines[c],a=new THREE.Vector3(L[0]/15-6,Y(L[1]),(1.5-c)*.5),b=new THREE.Vector3(L[2]/15-6,Y(L[3]),(1.5-c)*.5),g=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,a.distanceTo(b),8),mat(COL[c]));g.position.copy(a).add(b).multiplyScalar(.5);g.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),b.clone().sub(a).normalize());scene.add(g);trend.push(g)}}
+  [DATA.lines,DATA.lines2].forEach((W,w)=>{const L=W[c],sx=v=>w?v*.12-6:v/15-6,a=new THREE.Vector3(sx(L[0]),Y(L[1]),(1.5-c)*.5),b=new THREE.Vector3(sx(L[2]),Y(L[3]),(1.5-c)*.5),g=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,a.distanceTo(b),8),mat(COL[c]));g.position.copy(a).add(b).multiplyScalar(.5);g.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),b.clone().sub(a).normalize());g.userData.w=w+1;scene.add(g);trend.push(g)})}}
 function setLabs(v){const L=[...(v.labs||[])];if(v.means)v.means.forEach((m,c)=>L.push({p:[CX(c),-6.1,0],h:`C0${c+1}<b>${m.toFixed(2)}</b>`,c}));if(v.axis)for(let s=50;s<=100;s+=10)L.push({p:[-7,Y(s),-.6],h:v.mins?(s-50)*4:s,dim:1});
  $('#labs').innerHTML='';labs=L.map(l=>{const e=document.createElement('div');e.className='lab';e.innerHTML=l.h;e.style.color=l.dim?'#a9bcb0':l.c!=null?'#'+COL[l.c].getHexString():'#f3f0e4';$('#labs').append(e);setTimeout(()=>e.style.opacity=1,still?0:1300);return{e,p:new THREE.Vector3(...l.p)}})}
 function go(n){n=Math.max(0,Math.min(S.length-1,n));if(n===cur)return;cur=n;S.forEach((s,i)=>s.classList.toggle('on',i===n));$('#src').style.visibility=n===7||n===8?'hidden':'';$('#pg').textContent=`${n+1} / ${S.length}`;history.replaceState(null,'','#'+(n+1));if(!R)return;
@@ -101,7 +103,7 @@ function frame(t){requestAnimationFrame(frame);const dt=Math.min(.05,(t-last)/10
  const g=still?1:1-Math.pow(.06,dt),on=e>1.1||still,w=still?0:Math.sin(t/2600)*v.sway;
  tmp.set(...v.cam);tmp.applyAxisAngle(new THREE.Vector3(0,1,0),w);camNow.lerp(tmp,g);shNow+=(v.sh-shNow)*g;cam.position.copy(camNow);look.y+=((v.ly||0)-look.y)*g;cam.lookAt(look);cam.setViewOffset(1920,1080,-shNow,0,1920,1080);cam.updateMatrixWorld();
  const fade=(m,o)=>{m.material.opacity+=(o-m.material.opacity)*g;m.visible=m.material.opacity>.01};
- axis.children.forEach(m=>fade(m,v.axis&&on?.55:0));trend.forEach(m=>fade(m,v.lines&&on?.95:0));
+ axis.children.forEach(m=>fade(m,v.axis&&on?.55:0));trend.forEach(m=>fade(m,v.lines===m.userData.w&&on?.95:0));
  meanBars.forEach((m,c)=>{fade(m,v.means&&on?1:0);if(v.means)m.position.y+=((v.mins?YM:Y)(v.means[c])-m.position.y)*g});
  R.render(scene,cam);
  labs.forEach(l=>{tmp.copy(l.p).project(cam);l.e.style.transform=`translate(${(tmp.x+1)*960}px,${(1-tmp.y)*540}px) translate(-50%,-50%)`})}
